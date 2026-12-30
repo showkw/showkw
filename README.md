@@ -4,8 +4,7 @@
 
 ---
 
-[![showkw's all-time token usage, estimated cost, and rank on Tokscale](https://tokscale.ai/api/embed/showkw/svg)](https://tokscale.ai/u/showkw)
-[![Tokscale Stats](https://tokscale.ai/api/embed/showkw/svg?template=graph&tokens=compact&cost=compact)](https://tokscale.ai/u/showkw)
+[![showkw's all-time token usage, estimated cost, and rank on Tokscale](https://tokscale.ai/api/embed/showkw/svg?template=graph&tokens=compact&cost=compact)](https://tokscale.ai/u/showkw)
 
 ## 🧠 About Me
 
