@@ -34,6 +34,3 @@
 
 ---
 
-## 🧰 Featured Project
-
-[**MimoBox**](https://github.com/showkw/mimobox) is a local sandbox for AI agents. It runs model-generated code with restricted permissions and integrates with agents through a [Python SDK](https://github.com/showkw/mimobox/blob/master/docs/python-sdk.md) or an [MCP server](https://github.com/showkw/mimobox/blob/master/docs/mcp-server.md).
