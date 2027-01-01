@@ -29,7 +29,7 @@
 
 **Agents & Systems Engineering**
 
-- I experiment with **Codex** and **Claude Code**, using **MCP** to give agents tools to run code and check the results.
+- I experiment with **Codex** and **Gemini**, using **MCP** to give agents tools to run code and check the results.
 - I build local tools in **Rust** and **Python** and explore how **Linux**, **WebAssembly**, and **microVMs** can isolate code and restrict file and network access.
 
 ---
